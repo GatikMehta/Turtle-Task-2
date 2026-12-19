@@ -1,0 +1,8 @@
+string shape
+float64 size
+---
+bool success
+string message
+---
+uint32 side_number
+float32 percent_complete
